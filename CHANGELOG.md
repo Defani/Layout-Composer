@@ -1,5 +1,54 @@
 # Changelog
 
+## 1.13.0 (2026-12-18)
+
+A reorganised workspace, a template library, QGIS-style layer styling and labels, effects, themes and a full-window export. This release also contains the 1.12 work, which was not published separately.
+
+### Workspace
+- Ribbon tabs are now **Add, Draw, Style and View**, with contextual tabs (Frame, Table, Picture) for the selected item. Map Tools and duplicate buttons were removed from the ribbon and the top bar, so each command appears once.
+- **Draw** tab: select, rectangle (R), ellipse (O), line (L), pen (P), arrow (Shift+L), pencil (Shift+P), and content tools.
+- **View** tab: rulers, canvas grid, guides, margins, layout grid, snapping, zoom, panels (Contents, right dock, Focus) and Settings.
+- Right dock in groups: Item (Props, Legend), Page (Templates), Style (Layer, Effects, Icons). Props has Item, Page and Variables tabs; the Page tab holds the paper sizes, orientation, custom size, paper colour, and margins, grid and guides.
+- ‹ › handles in the middle of both side panels.
+- Contents grouped into Map frames, Cartographic elements and Map elements, with symbol patches under each layer.
+- Zoom moved to the status bar. Outline icons throughout; no coloured backgrounds on active items.
+
+### Templates
+- 122 built-in templates: 10 thematic standard sheets (A4 to A0, landscape and portrait), 24 city posters (4 layouts, light and dark, A4, A3, 50×70 cm), 80 map styles (20 styles × 4 layouts), and the earlier presets.
+- Custom templates with a name, group and folder.
+- Category chips, search, and grey wireframe thumbnails.
+- Placeholder text (lorem ipsum) and picture placeholders for logos that can be replaced with **Change**.
+- Applying a template is a single undo step.
+
+### Layer styling and labels
+- Layer styling dock with Symbology, Custom, Labels and Effects tabs. It opens from a click on a layer, its ⋯ menu, or a right-click.
+- 122 palettes, categorised, graduated and single modes, a colour wheel, and a custom gradient and palette editor (My palettes).
+- The standard symbology library is under *Load style…*.
+- Labels: field, upper case, size, colour, halo, placement, offset, minimum zoom, overlap. Colours and labels are written to the GeoLibre layer style.
+- Rename a layer for the layout (double-click or ⋯ → Rename); linked legends follow.
+- Template items get readable names (Title, Panel box, Rule line, the first words of a text).
+
+### Effects, legend, icons, pictures
+- Effects catalogue for items and per layer: soft fade and vignette edges, circle insets without a background, shadows, glass, glow, inner glow, inner gradient, tone (grayscale, sepia, brightness, contrast, hue, tint).
+- Legend panel: arrangement, columns, spacing, patch shapes (square, triangle, circle, custom symbol), fonts, background, border.
+- Icons panel: add files or a folder, recolour SVG, swap the selected icon.
+- TIFF pictures are decoded; EPS shows its embedded TIFF or EPSI preview.
+
+### Settings, themes, export
+- Full-window Settings: General, Canvas & grid, Guides & margins, Selection, Export, Libraries, Appearance, Shortcuts.
+- Margin lines default to 0.2 mm, with colour, thickness and dashed options.
+- Themes: Auto, Light, Gray, Soft dark, Dark; icon size; export button style.
+- Export button at the top right opens a full window with settings and a live preview, and can remember a destination folder.
+- Reopening Layout Composer opens the last layout instead of a new one.
+
+### Fixes
+- Applying a template could take several Ctrl+Z presses to undo; it is now one step.
+- Labels did not show when the host does not create a label layer from the style; a fallback label layer is added.
+- Page panel: tidier paper grid, no duplicated page-size section, the 16:9 slide size shows as landscape.
+- Layout variables rows no longer clip their values.
+- Style gallery samples and tree arrows are readable in Dark and Soft dark.
+- The ribbon fits on 1280 px wide screens.
+
 ## 1.11.0 — 2026-10-22
 
 A Word-style workspace with far more room for the page, many new items and a long list of fixes.

@@ -2,7 +2,7 @@
 
 **Cartographic layout designer for [GeoLibre](https://plugins.geolibre.app)**. Design publication-ready maps in a Word-style workspace — map frames, coordinate grids, legends, matplotlib-style color bars, attribute tables and Plotly charts from your layers, Mermaid diagrams, LaTeX formulas, symbols and icon catalogs, GeoPDF export and QGIS template exchange — without leaving GeoLibre.
 
-![Version](https://img.shields.io/badge/version-1.11.0-0d99ff)
+![Version](https://img.shields.io/badge/version-1.13.0-0d99ff)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![GeoLibre plugin](https://img.shields.io/badge/GeoLibre-plugin-4e8a2e)
 ![Category: Cartography](https://img.shields.io/badge/category-Cartography-6a3d9a)
@@ -27,8 +27,80 @@ Author: **Defani Arman Alfitriansyah** · Repository: <https://github.com/Defani
 
 ---
 
+## What's new in 1.13
+
+1.13 reorganises the workspace and adds a template library, QGIS-style layer styling, labels, effects, themes and a full-window export. It also includes the 1.12 work, which was never published on its own. The full list is in [CHANGELOG.md](CHANGELOG.md).
+
+![Layout Composer 1.13 workspace](docs/img/v113-overview.jpg)
+
+### A tidier workspace
+- **Four ribbon tabs:** Add, Draw, Style and View. A contextual tab (Frame, Table, Picture) appears when you select that kind of item. Each command lives in one place only.
+- **Draw tab** with Figma-like tools: rectangle (R), ellipse (O), line (L), pen (P), arrow (Shift+L) and pencil (Shift+P).
+- **View tab:** show or hide rulers, canvas grid, guides, margins and the layout grid; snapping; zoom; and the side panels (Contents, right dock, Focus mode).
+- **Right dock** in three groups: *Item* (Props, Legend), *Page* (Templates) and *Style* (Layer, Effects, Icons). Each side panel has a ‹ › handle in the middle of its edge to open and close it.
+- **Contents panel** grouped into *Map frames*, *Cartographic elements* (legend, north arrow, scale bar, colour bar) and *Map elements* (text, pictures, shapes). Every layer shows its symbol patch.
+- **Zoom** moved to the status bar. All icons are outline icons.
+
+| Draw tab | View tab |
+|---|---|
+| ![Draw tab](docs/img/v113-ribbon-draw.jpg) | ![View tab](docs/img/v113-ribbon-view.jpg) |
+
+### Templates: 122 built in, plus your own
+- **Thematic standard (10):** thematic map sheets for A4, A3, A2, A1 and A0, landscape and portrait. Each has a DMS grid with a zebra frame, a double neatline, a title block with a logo, a north arrow, a graphic and numeric scale, the projection, a legend, a location diagram and a data-source block. Text and line sizes scale with the paper.
+- **City posters (24):** black and white street-map posters in four layouts (framed, circle with coordinates and a rule, title band, title on top), in light and dark, at A4, A3 and 50×70 cm. The coordinates come from the map's centre.
+- **Map styles (80):** 20 styles (Classic, Swiss, Vintage, Blueprint, Night lights, Soft fade, Ink & paper, Nature, Ocean, Desert, Pastel, Editorial, Bold infographic, Dark modern, Topographic, Glass, Neon, Atlas sheet, Monochrome, Warm report), each in four layouts (Poster, Side panel, Title band, Square).
+- **Your own templates:** save the current layout with a name, a group and a folder.
+- All template text is placeholder (lorem ipsum), and logos are picture placeholders: select one and use **Change** to put your own image in.
+- Templates are grouped by category, with a search box and grey wireframe thumbnails. Applying a template is one undo step.
+
+| Templates | City poster | Thematic sheet |
+|---|---|---|
+| ![Templates panel](docs/img/v113-templates.jpg) | ![City poster](docs/img/v113-city-circle.jpg) | ![Thematic sheet](docs/img/v113-thematic.jpg) |
+
+### Layer styling, as in QGIS
+Click a layer in Contents, or right-click it, or use its ⋯ menu, and the **Layer styling** dock opens with four tabs:
+- **Symbology:** categorised, graduated or single symbol, 122 palettes, a colour wheel, and *Load style…* for the standard symbology library.
+- **Custom:** build your own gradient or palette and keep it in *My palettes*.
+- **Labels:** field, upper case, size, colour, halo, placement (around a point or along a line), offset, minimum zoom and overlap.
+- **Effects:** glow, inner glow, inner gradient, shadows and more, per layer.
+
+Colours and labels are written into the layer's style in GeoLibre, so the main map changes too. Layer names can be renamed for the layout (double-click, or ⋯ → Rename); the legend follows. Items in Contents can be renamed the same way, and template items get readable names (Title, Panel box, Rule line).
+
+| Symbology | Labels | Layer effects | Layer menu |
+|---|---|---|---|
+| ![Symbology](docs/img/v113-layer-symbology.jpg) | ![Labels](docs/img/v113-layer-labels.jpg) | ![Layer effects](docs/img/v113-layer-effects.jpg) | ![Layer menu](docs/img/v113-layer-menu.jpg) |
+
+### Effects, legend and icons
+- **Effects** catalogue for any item: soft fade, circle or vignette edges, drop shadow, glass, light, and tone (grayscale, sepia, brightness, contrast, tint). Map frames can be circle insets without a background.
+- **Legend** panel: arrangement, columns, spacing, patch shape (square, triangle, circle or a custom symbol), fonts, background and border.
+- **Icons** panel: add SVG or picture files or a whole folder, recolour SVG icons, and swap the selected icon.
+- Pictures: TIFF is decoded, and EPS shows its embedded preview.
+
+| Effects | Page |
+|---|---|
+| ![Effects](docs/img/v113-effects.jpg) | ![Page settings](docs/img/v113-page.jpg) |
+
+### Settings, themes and export
+- **Settings** (gear, top left) opens a full window: General, Canvas & grid, Guides & margins (colour, thickness, dashed; margins default to 0.2 mm), Selection, Export, Libraries, Appearance and Shortcuts.
+- **Themes:** Auto (follows GeoLibre), Light, Gray, Soft dark and Dark, plus icon size and export button style.
+- **Export** is the blue button at the top right. It opens a full window with the settings on the left (format, DPI, background, file name, destination folder) and a live preview on the right.
+- Closing and reopening Layout Composer brings back the layout you were working on.
+
+| Settings | Export |
+|---|---|
+| ![Settings](docs/img/v113-settings.jpg) | ![Export](docs/img/v113-export.jpg) |
+
+| Dark | Soft dark | Gray |
+|---|---|---|
+| ![Dark theme](docs/img/v113-dark.jpg) | ![Soft dark theme](docs/img/v113-softdark.jpg) | ![Gray theme](docs/img/v113-gray.jpg) |
+
+> The GeoLibre registry build leaves out Ask AI and the Map Tools on GeoLibre's map, as in 1.11. The desktop build in `plugin/` has everything.
+
+---
+
 ## Contents
 
+- [What's new in 1.13](#whats-new-in-113)
 - [Features](#features)
 - [Screenshots](#screenshots)
 - [Install](#install)
