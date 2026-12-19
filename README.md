@@ -2,7 +2,7 @@
 
 **Cartographic layout designer for [GeoLibre](https://plugins.geolibre.app)**. Design publication-ready maps in a Word-style workspace: map frames, coordinate grids, legends, matplotlib-style color bars, attribute tables and Plotly charts from your layers, Mermaid diagrams, LaTeX formulas, symbols and icon catalogs, GeoPDF export and QGIS template exchange: without leaving GeoLibre.
 
-![Version](https://img.shields.io/badge/version-1.15.0-0d99ff)
+![Version](https://img.shields.io/badge/version-1.15.1-0d99ff)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![GeoLibre plugin](https://img.shields.io/badge/GeoLibre-plugin-4e8a2e)
 ![Category: Cartography](https://img.shields.io/badge/category-Cartography-6a3d9a)
@@ -30,6 +30,11 @@ Author: **Defani Arman Alfitriansyah** · Repository: <https://github.com/Defani
 ## What's new in 1.15
 
 1.15 adds Data View and Layout View, puts the map scale in the status bar, makes items follow the page size, rebuilds the legend and tells you when a new version is out. It also includes the 1.14 work, which was never published on its own. The full list is in [CHANGELOG.md](CHANGELOG.md).
+
+### 1.15.1
+- **Class list under Categories:** every class with its own fill and outline colour, as in QGIS. Click a swatch to change it.
+- **No fill** and **no outline** for every class or for one class, and one outline width for all.
+- **Zoom to layer** in the layer ⋯ menu.
 
 ![Layout Composer 1.15: portrait A4 thematic sheet with the SK 399 zonation colours](docs/img/v115-overview.jpg)
 

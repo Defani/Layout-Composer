@@ -161,7 +161,7 @@ rep('activate(t,e={}){p.app=t;','activate(t,e={}){p.app=t;try{glcUiTick(!!e.embe
 rep('deactivate(t){en();','deactivate(t){en();try{glcUiStop()}catch{}','ui stop');
 rep('a.append(c?ht("Rename\\u2026"','a.append(...[c?ht("Rename\\u2026"','ctx menu no null 1');
 rep('ht("Delete",cr,{kbd:"Del",iconName:"trash",danger:!0}))}else a.append(','ht("Delete",cr,{kbd:"Del",iconName:"trash",danger:!0})].filter(Boolean))}else a.append(','ctx menu no null 2');
-rep('qo="1.11.0"', 'qo="1.15.0"', 'version');
+rep('qo="1.11.0"', 'qo="1.15.1"', 'version');
 
 {const a='return typeof t[t.length-1]=="string"&&r.push({label:"Other",color:t[t.length-1],other:!0}),{classes:r}}',b='return typeof t[t.length-1]=="string"&&!/^rgba\\([^)]*,\\s*0\\)$/.test(t[t.length-1])&&r.push({label:"Other",color:t[t.length-1],other:!0}),{classes:r}}';console.log("other x"+(src.split(a).length-1));src=src.split(a).join(b)}
 /*NO-EMDASH*/src=src.split(' \u2014 ').join(': ').split('\u2014').join('-').split(' \\u2014 ').join(': ').split('\\u2014').join('-');

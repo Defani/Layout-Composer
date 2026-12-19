@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.15.1 (2026-12-19)
+
+### Symbology
+- **Class list under Categories, as in QGIS.** After you pick a field and a palette, every class is listed with its feature count. Click a fill swatch to change that class's colour; the GeoLibre map and the legend follow. Works the same after applying a style from the symbology library. *Reset* goes back to the palette colours.
+- **Fill:** *No fill* for every class, or the no-fill button on one class.
+- **Outline:** a width for every class, *None* for every class, or a colour or the no-outline button on one class.
+- Changing opacity, outline or reverse keeps the colours you set by hand, and keeps a style loaded from the library instead of reapplying the last palette.
+
+### Contents
+- **Zoom to layer** in the layer ⋯ menu: fits the map frame to that layer. One undo step.
 ## 1.15.0 (2026-12-19)
 
 Data View and Layout View, the map scale in the status bar, items that follow the page size, a rebuilt legend and an update notice. This release also contains the 1.14 work, which was not published separately.
