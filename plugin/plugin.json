@@ -1,7 +1,7 @@
 {
   "id": "layout-composer",
   "name": "Layout Composer",
-  "version": "1.13.0",
+  "version": "1.15.0",
   "entry": "index.js",
   "style": "style.css",
   "author": "Defani Arman Alfitriansyah",
@@ -22,7 +22,7 @@
     "symbology",
     "labels"
   ],
-  "description": "Cartographic print layout designer for GeoLibre: 122 map templates (thematic standard sheets A4 to A0, city posters, 20 map styles) and your own, QGIS-style layer styling with 122 palettes, custom gradients, labels and per-layer effects written back to the GeoLibre map, item effects (fade, vignette, shadow, glass, tone), a legend panel, an icon library, live map frames with locked scale and DMS/DD/UTM grids, inset maps, a ribbon (Add, Draw, Style, View), attribute tables and Plotly charts, Mermaid, LaTeX, color bars, scale bars and north arrows, light, gray and dark themes, QGIS .qpt import/export, and PNG/JPG/PDF/vector PDF/GeoPDF/SVG/TIFF export from a full-window export with live preview.",
+  "description": "Cartographic print layout designer for GeoLibre: Data View and Layout View, the map scale in the status bar, items that follow the page size, 122 map templates (thematic standard sheets A4 to A0, city posters, 20 map styles) and your own, QGIS-style layer styling with palettes, custom gradients, labels and per-layer effects written back to the GeoLibre map, legends with QGIS-style patch shapes, vertical or horizontal layout and frame-only entries, an SK 399 national park zonation style, an update notice, item effects, an icon library, live map frames with locked scale and DMS/DD/UTM grids, inset maps with grid labels, GeoLibre catalogue basemaps, attribute tables and Plotly charts, Mermaid, LaTeX, color bars, scale bars and north arrows, light, gray and dark themes, QGIS .qpt import/export, and PNG/JPG/PDF/vector PDF/GeoPDF/SVG/TIFF export with a live preview.",
   "engines": [
     "maplibre"
   ]
