@@ -1,5 +1,45 @@
 # Changelog
 
+## 1.17.0 (2026-12-29)
+
+This release also contains the 1.16 work, which was not published separately.
+
+### Map engine
+- Flat world maps in a real map projection (Equal Earth and others), and a switch between the projections in the map panel.
+- **Map extent by coordinates**, with a coordinate system (issue #4).
+- **Layers off for one map**, for a plain inset (issue #3).
+- Data View and Layout View switch in the status bar, on the GeoLibre map as well.
+
+### Drawing and color
+- Draw tab: shapes, pen, pencil, paths, arc, text on a path, union, subtract, intersect, exclude, points, flatten, outline and mask.
+- One color window for everything: solid, linear, radial, angular, diamond, image and hatch, with opacity and stops. It works on shapes, on the background and border of every item, on text and on the paper.
+- Image crop, exposure, contrast, saturation, temperature, tint, highlights and shadows. The colors of an SVG picture can be changed one by one.
+
+### Color bar
+- 18 shapes. Limits, interval, number format and size adapt to the bar, and colors and range are read from the layer.
+
+### Page and panels
+- Each setting has one place. The ribbon holds tools, the side panel holds settings.
+- Focus has an exit button, and Esc leaves it.
+- Rulers with finer numbers, movable guides, thin square sliders, square corners.
+- Map check: common design rules with a one-click fix, and a color vision preview.
+
+### Export
+- Size in pixels, quality, 256-color PNG, an estimated file size, and a warning when an image is too large (issue #5).
+- The export window waits for the save dialog: "Saved" appears after the file is written, "Not saved" when the dialog is cancelled.
+- Vector PDF now draws shadows, hatches, picture adjustments, gradient text and web fonts.
+
+### Fixes
+- A rounded map frame clips the map with the same radius.
+- Legend limits show only the decimals they need.
+- A table follows the rounded corners of its border, and a scale bar stays inside its background.
+- No repeated grid labels where a line runs along the frame.
+- The toolbar above a selected item no longer hides under the ruler.
+- Color bar labels stay after a layout is reopened.
+
+### Removed
+- Map Series.
+
 ## 1.15.1 (2026-12-19)
 
 ### Symbology

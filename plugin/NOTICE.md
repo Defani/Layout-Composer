@@ -17,3 +17,4 @@ downloads the picture from the address the user pastes and stores it in the layo
 
 Icons and fonts are not bundled: Maki and Temaki (CC0) and Material Symbols (Apache-2.0) SVGs are fetched from
 jsDelivr when placed, and Google Fonts (each family's open license) from fonts.googleapis.com when chosen.
+Flags (flag-icons, MIT) are fetched from jsDelivr when flags are switched on in data labels or a ranking.

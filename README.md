@@ -1,8 +1,8 @@
 # Layout Composer
 
-**Cartographic layout designer for [GeoLibre](https://plugins.geolibre.app)**. Design publication-ready maps in a Word-style workspace: map frames, coordinate grids, legends, matplotlib-style color bars, attribute tables and Plotly charts from your layers, Mermaid diagrams, LaTeX formulas, symbols and icon catalogs, GeoPDF export and QGIS template exchange: without leaving GeoLibre.
+**Cartographic layout designer for [GeoLibre](https://plugins.geolibre.app)**. Design publication-ready maps in a clean GIS workspace: map frames, flat world maps and globes, coordinate grids, legends, color bars in 18 shapes, attribute tables and Plotly charts from your layers, Mermaid diagrams, LaTeX formulas, symbols and icon catalogs, GeoPDF export and QGIS template exchange: without leaving GeoLibre.
 
-![Version](https://img.shields.io/badge/version-1.15.1-0d99ff)
+![Version](https://img.shields.io/badge/version-1.17.0-0d99ff)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![GeoLibre plugin](https://img.shields.io/badge/GeoLibre-plugin-4e8a2e)
 ![Category: Cartography](https://img.shields.io/badge/category-Cartography-6a3d9a)
@@ -21,144 +21,57 @@
 
 Author: **Defani Arman Alfitriansyah** · Repository: <https://github.com/Defani/Layout-Composer>
 
-![Layout Composer editor](docs/img/v115-overview.jpg)
+![Layout Composer editor](docs/img/v117-overview.jpg)
 
-*The editor with the national park zonation sample on a portrait A4 thematic sheet, coloured with the built-in SK 399 zonation style. The slope map of Kabupaten Kuningan made with the plugin is in [`examples/`](examples/).*
+*The editor in GeoLibre Desktop with a national park zonation sample on a portrait A4 sheet. The slope map of Kabupaten Kuningan made with the plugin is in [`examples/`](examples/).*
 
 ---
 
-## What's new in 1.15
+## What's new in 1.17
 
-1.15 adds Data View and Layout View, puts the map scale in the status bar, makes items follow the page size, rebuilds the legend and tells you when a new version is out. It also includes the 1.14 work, which was never published on its own. The full list is in [CHANGELOG.md](CHANGELOG.md).
+1.17 draws flat world maps in a real map projection, adds a full Draw tab, gives every item and the page the same color window, and cleans up the whole interface. It also includes the 1.16 work, which was never published on its own. The full list is in [CHANGELOG.md](CHANGELOG.md).
 
-### 1.15.1
-- **Class list under Categories:** every class with its own fill and outline colour, as in QGIS. Click a swatch to change it.
-- **No fill** and **no outline** for every class or for one class, and one outline width for all.
-- **Zoom to layer** in the layer ⋯ menu.
+### Maps
+- **Flat world maps in a real projection** (Equal Earth and others), with a switch between projections in the map panel.
+- **Map extent by coordinates**, with a coordinate system.
+- **Layers off for one map frame**, for a plain inset.
+- World, globe and lens frames, and names and values from your data as labels on the map.
 
-![Layout Composer 1.15: portrait A4 thematic sheet with the SK 399 zonation colours](docs/img/v115-overview.jpg)
+### Draw
+- Rectangle, ellipse, arc, line, arrow, polygon, star and more shapes; pen, pencil, polyline, closed path and text on a path.
+- Union, subtract, intersect, exclude, flatten, outline, points and mask.
+
+### Color
+- **One color window for everything:** solid, linear, radial, angular, diamond, image and hatch, with opacity and stops. It works on shapes, on the background and border of every item, on text and on the page.
+- **Color bar in 18 shapes.** Colors and range are read from the layer; limits, interval, number format and size adapt to the bar.
+- **Pictures:** crop, exposure, contrast, saturation, temperature, tint, highlights and shadows. The colors of an SVG picture can be changed one by one.
 
 ### Workspace
-- **Data View | Layout View:** a switch above Contents, and on the GeoLibre map while the composer is closed. Data View is the GeoLibre map; Layout View is the composer. The switch follows the light or dark look of GeoLibre and of the composer.
-- **Map scale in the status bar,** as in ArcGIS Pro. It shows the scale of the selected map frame; type a scale, pick a round one, or lock it.
-- **Steady Contents panel:** it no longer flickers while you move items.
-- The right dock button *Props* is now *Page*. The Map Tools dock on the GeoLibre map was removed.
+- **Data View and Layout View** icons at the bottom left, in the composer and on the GeoLibre map.
+- Each setting has one place: the ribbon holds tools, the side panel holds settings.
+- **Map check** looks for common design problems, with a one-click fix, and previews the page for color vision deficiency.
+- **Focus** hides the panels. Leave it with its button or Esc.
 
-### Update notice
-- When a newer release is published on GitHub, a notice opens in the middle of the layout with the version and what is new. **Update plugin** opens *Settings › Manage plugins › Upgradeable* in GeoLibre, where the official Update button installs it. *Later* hides it until the next start; *Skip this version* hides it for that version.
-- *Settings › General › Updates* has a **Check for updates** button and shows the installed version.
-
-### Page
-- Change the paper size or orientation and the items follow the page: map frames, shapes, tables and charts stretch, while legends, text, north arrows and scale bars keep their proportions. Turn it off with *Scale items with the page*.
-- More paper sizes, print formats and social media formats.
-
-### Legend and symbology
-- Patch shapes as in QGIS, spacing controls, and a vertical or horizontal arrangement.
-- *Only show classes visible in the map frame* lists just what is inside the frame.
-- Continuous rasters are listed as classes with their actual values.
-- The legend follows colour changes made in the composer and in GeoLibre.
-- **Zonasi Taman Nasional 1:50.000** in the symbology library, with the SK 399 zone colours (Inti, Rimba, Perlindungan Bahari, Pemanfaatan, Tradisional, Rehabilitasi, Religi Budaya dan Sejarah, Khusus). Class values match without regard to case or punctuation, so "Religi Budaya dan Sejarah" matches "Religi, Budaya dan Sejarah".
-
-### Maps and text
-- Grid labels on circular inset maps.
-- Basemaps from the GeoLibre catalogue, in a GeoLibre-style picker.
-- `{created}` inserts the date the layout was created.
-
-| Data View | Layout View, dark |
-|---|---|
-| ![Data View: the GeoLibre map with the view switch](docs/img/v115-data-view.jpg) | ![Dark theme](docs/img/v115-dark.jpg) |
-
-| Symbology library | Legend panel |
-|---|---|
-| ![SK 399 zonation style applied to a layer](docs/img/v115-layer-symbology.jpg) | ![Legend panel](docs/img/v115-legend.jpg) |
-
-| Page and paper size | Basemap picker |
-|---|---|
-| ![Page panel with Scale items with the page](docs/img/v115-page.jpg) | ![Basemaps from the GeoLibre catalogue](docs/img/v115-basemaps.jpg) |
-
-| Settings with Check for updates | Export |
-|---|---|
-| ![Settings: General](docs/img/v115-settings.jpg) | ![Export with live preview](docs/img/v115-export.jpg) |
-
-> The GeoLibre registry build leaves out Ask AI. The desktop build in `plugin/` has everything.
-
----
-
-## What's new in 1.13
-
-1.13 reorganises the workspace and adds a template library, QGIS-style layer styling, labels, effects, themes and a full-window export. It also includes the 1.12 work, which was never published on its own. The full list is in [CHANGELOG.md](CHANGELOG.md).
-
-![Layout Composer workspace](docs/img/v115-ribbon-frame.jpg)
-
-### A tidier workspace
-- **Four ribbon tabs:** Add, Draw, Style and View. A contextual tab (Frame, Table, Picture) appears when you select that kind of item. Each command lives in one place only.
-- **Draw tab** with Figma-like tools: rectangle (R), ellipse (O), line (L), pen (P), arrow (Shift+L) and pencil (Shift+P).
-- **View tab:** show or hide rulers, canvas grid, guides, margins and the layout grid; snapping; zoom; and the side panels (Contents, right dock, Focus mode).
-- **Right dock** in three groups: *Item* (Props, Legend), *Page* (Templates) and *Style* (Layer, Effects, Icons). Each side panel has a ‹ › handle in the middle of its edge to open and close it.
-- **Contents panel** grouped into *Map frames*, *Cartographic elements* (legend, north arrow, scale bar, colour bar) and *Map elements* (text, pictures, shapes). Every layer shows its symbol patch.
-- **Zoom** moved to the status bar. All icons are outline icons.
+### Export
+- Size in pixels, quality, 256-color PNG and an estimated file size.
+- Vector PDF draws shadows, hatches, picture adjustments, gradient text and web fonts.
+- "Saved" appears only after the file is written.
 
 | Draw tab | View tab |
 |---|---|
-| ![Draw tab](docs/img/v115-ribbon-draw.jpg) | ![View tab](docs/img/v115-ribbon-view.jpg) |
+| ![Draw tab](docs/img/v117-ribbon-draw.jpg) | ![View tab](docs/img/v117-ribbon-view.jpg) |
 
-### Templates: 122 built in, plus your own
-- **Thematic standard (10):** thematic map sheets for A4, A3, A2, A1 and A0, landscape and portrait. Each has a DMS grid with a zebra frame, a double neatline, a title block with a logo, a north arrow, a graphic and numeric scale, the projection, a legend, a location diagram and a data-source block. Text and line sizes scale with the paper.
-- **City posters (24):** black and white street-map posters in four layouts (framed, circle with coordinates and a rule, title band, title on top), in light and dark, at A4, A3 and 50×70 cm. The coordinates come from the map's centre.
-- **Map styles (80):** 20 styles (Classic, Swiss, Vintage, Blueprint, Night lights, Soft fade, Ink & paper, Nature, Ocean, Desert, Pastel, Editorial, Bold infographic, Dark modern, Topographic, Glass, Neon, Atlas sheet, Monochrome, Warm report), each in four layouts (Poster, Side panel, Title band, Square).
-- **Your own templates:** save the current layout with a name, a group and a folder.
-- All template text is placeholder (lorem ipsum), and logos are picture placeholders: select one and use **Change** to put your own image in.
-- Templates are grouped by category, with a search box and grey wireframe thumbnails. Applying a template is one undo step.
-
-| Templates | City poster | Thematic sheet |
-|---|---|---|
-| ![Templates panel](docs/img/v115-templates.jpg) | ![City poster](docs/img/v115-city-poster.jpg) | ![Thematic sheet](docs/img/v115-overview.jpg) |
-
-### Layer styling, as in QGIS
-Click a layer in Contents, or right-click it, or use its ⋯ menu, and the **Layer styling** dock opens with four tabs:
-- **Symbology:** categorised, graduated or single symbol, 122 palettes, a colour wheel, and *Load style…* for the standard symbology library.
-- **Custom:** build your own gradient or palette and keep it in *My palettes*.
-- **Labels:** field, upper case, size, colour, halo, placement (around a point or along a line), offset, minimum zoom and overlap.
-- **Effects:** glow, inner glow, inner gradient, shadows and more, per layer.
-
-Colours and labels are written into the layer's style in GeoLibre, so the main map changes too. Layer names can be renamed for the layout (double-click, or ⋯ → Rename); the legend follows. Items in Contents can be renamed the same way, and template items get readable names (Title, Panel box, Rule line).
-
-| Symbology | Labels | Layer effects | Layer menu |
-|---|---|---|---|
-| ![Symbology](docs/img/v115-layer-symbology.jpg) | ![Labels](docs/img/v115-layer-labels.jpg) | ![Layer effects](docs/img/v115-layer-effects.jpg) | ![Custom palettes and gradients](docs/img/v115-layer-custom.jpg) |
-
-### Effects, legend and icons
-- **Effects** catalogue for any item: soft fade, circle or vignette edges, drop shadow, glass, light, and tone (grayscale, sepia, brightness, contrast, tint). Map frames can be circle insets without a background.
-- **Legend** panel: arrangement, columns, spacing, patch shape (square, triangle, circle or a custom symbol), fonts, background and border.
-- **Icons** panel: add SVG or picture files or a whole folder, recolour SVG icons, and swap the selected icon.
-- Pictures: TIFF is decoded, and EPS shows its embedded preview.
-
-| Effects | Page |
+| Layer styling | Export |
 |---|---|
-| ![Effects](docs/img/v115-effects.jpg) | ![Page settings](docs/img/v115-page.jpg) |
+| ![Layer styling with a class list](docs/img/v117-layer-styling.jpg) | ![Export with live preview](docs/img/v117-export.jpg) |
 
-### Settings, themes and export
-- **Settings** (gear, top left) opens a full window: General, Canvas & grid, Guides & margins (colour, thickness, dashed; margins default to 0.2 mm), Selection, Export, Libraries, Appearance and Shortcuts.
-- **Themes:** Auto (follows GeoLibre), Light, Gray, Soft dark and Dark, plus icon size and export button style.
-- **Export** is the blue button at the top right. It opens a full window with the settings on the left (format, DPI, background, file name, destination folder) and a live preview on the right.
-- Closing and reopening Layout Composer brings back the layout you were working on.
-
-| Settings | Export |
-|---|---|
-| ![Settings](docs/img/v115-settings.jpg) | ![Export](docs/img/v115-export.jpg) |
-
-| Dark | Soft dark | Gray |
-|---|---|---|
-| ![Dark theme](docs/img/v115-dark.jpg) | ![Soft dark theme](docs/img/v115-softdark.jpg) | ![Gray theme](docs/img/v115-gray.jpg) |
-
-> The GeoLibre registry build leaves out Ask AI and the Map Tools on GeoLibre's map, as in 1.11. The desktop build in `plugin/` has everything.
+> The GeoLibre registry build leaves out Ask AI. The desktop build in `plugin/` has everything. Map Series and the Map Tools dock were removed.
 
 ---
 
 ## Contents
 
-- [What's new in 1.15](#whats-new-in-115)
-- [What's new in 1.13](#whats-new-in-113)
+- [What's new in 1.17](#whats-new-in-117)
 - [Features](#features)
 - [Screenshots](#screenshots)
 - [Install](#install)
@@ -178,14 +91,12 @@ Colours and labels are written into the layer's style in GeoLibre, so the main m
 
 | Area | What you get |
 |---|---|
-| **Workspace (new in 1.11)** | A **ribbon like Microsoft Word**: the *Insert* tab holds every element as large buttons; the *Format* tab shows the selection's settings in two-row groups with captions: no side panel needed, no scrollbar. Contextual tabs *Table Design / Table Layout* for tables and *Map Frame / Grid* for map frames. Layers open as a drop-down over the canvas (drag to reorder); the full property panel and Ask AI stay closed until opened, so the page gets the whole width. Page orientation, border, grid, guides, snap and the selection-frame look (color, solid / dashed / dotted, width) sit in the status bar. Canva / Figma-style drawing with a live size badge, proportional corner resize (text scales its lettering), and a Hand tool that moves the content of map frames. On the desktop app, *Save* and *Export* open a **Save as** dialog to pick the folder. |
+| **Workspace** | Data View (the GeoLibre map) and Layout View (the page). Ribbon tabs **Insert**, **Draw** and **View**, and a **Text** tab when text is selected. Layers on the left; on the right Item, Page, Templates, Variables, Layer, Effects and Icons. The map scale, page size and zoom sit in the status bar. Auto, light, gray, soft dark and dark themes. *Save* and *Export* open a **Save as** dialog on the desktop app, or write into a folder you choose. |
 | **Text like Word** | Font, size, grow / shrink, change case, clear formatting, bold, italic, six underline styles, strikethrough, sub / superscript, effects, highlight and font colors; **bullets and numbering** (1. · 1) · (1) · a. · a) · A. · i. · I. · 1.1) with a hanging indent, indent, sort, alignment incl. justify, line / paragraph spacing, shading, borders and a quick **Styles** gallery. Text boxes hug their text. A **Symbol dialog** with 28 Unicode subsets (incl. a *Map & GIS* set), symbol fonts, character codes, recent symbols and special characters. |
 | **Charts (Plotly)** | Bundled **Plotly.js**: donut, pie, column, bar, line, area, dots, lollipop, bubble, funnel, funnel area, treemap, sunburst, icicle, rose, radar, waterfall, histogram, box, violin and heat strip; Plotly, White, Minimal, Seaborn, ggplot2 and Dark styles; data from a layer (count, area, length, sum or average per class, in the layer's class colors) or typed rows; exported as vector SVG. |
 | **Diagrams & HTML** | **Mermaid** diagrams (flowchart, sequence, Gantt, pie, mind map, timeline, class, state…) with templates and themes, drawn as plain SVG. **HTML blocks** with your own HTML + CSS (sanitised, CSS scoped to the box), redrawn as SVG for export. |
 | **Tables like Word** | Header / total row, first / last column, banded rows / columns, 8 table styles, border style, width, pen color and which borders, shading; a cell editor that inserts or deletes rows and columns at the chosen cell; AutoFit, distribute columns, 3 × 3 alignment, cell margins. |
-| **Map Series (atlas)** | One layout, one page per feature of an index layer: the map frame zooms to each feature (or keeps its scale), text uses `{series_name}`, `{series_page}`, `{series_count}`, `{series:FIELD}`; page navigation in the ribbon and status bar; export the whole series as one multi-page PDF or one image per page. |
 | **Category Colors** | Colour a GeoLibre layer by class from its own data: Distinct 200 (non-gradient), official SK 399 class colours, Plotly, Tableau, ColorBrewer; opacity 100 % by default, outline, per-class edits; saved with the project and followed by the legends. |
-| **Map Tools** | A **Map Tools** submenu of the Layout Composer menu (and a ribbon over the map) with the workflows of *ArcGIS Pro Map Fundamentals*: coordinates in DD · DMS · DDM · UTM · **MGRS** (typed or pasted in any format, conversion window, right-click copy with a custom template, cursor readout); go to coordinate, zoom to scale or layer; points, lines and polygons from coordinate lists, CSV / spreadsheet rows, WKT or GeoJSON: into a new or an **existing** layer; move or delete selected features; **map chips** as PNG + world file; image footprints and images covering a point. |
 | **Pictures** | From a file or **from a link**; **Remove background** with remove.bg (your own API key); fit, fill, stretch, opacity, border, filters and masks. |
 | **Page** | Size catalog grouped by type: ISO A0–A6, ISO B0–B5, Letter/Legal/Tabloid/ANSI/Arch, F4, Indonesian minimum sizes per map scale, posters, photo prints, presentation (16:9, 4:3, 16:10, 4K) and social media (Instagram post/portrait/story, TikTok/Reels, Facebook, X, LinkedIn, YouTube, Pinterest, WhatsApp). Units mm · cm · in · pt · px (px at a chosen pixels-per-inch), orientation, single/double neatline, margins, canvas grid, ruler guides, smart snapping. |
 | **Map frames** | Live MapLibre map per frame, WYSIWYG at print scale, pan/zoom content (double-click), set or lock scale 1:n, rotation, zoom to layer, per-frame basemap (same as GeoLibre, streets, light, bright, satellite, topographic, none), **GeoLibre capture** mode that includes raster/COG layers.; **frame shapes**: rectangle, rounded, circle/ellipse, triangle, diamond, pentagon, hexagon, octagon, star, heart, shield, arch, or **any image as a mask** (PNG/SVG silhouette).; **layers per frame**: each frame shows its own set of GeoLibre layers (e.g. an inset with only the boundary), and linked legends follow. |
@@ -194,57 +105,45 @@ Colours and labels are written into the layer's style in GeoLibre, so the main m
 | **Legend** | Built from GeoLibre symbology (`match`, `step`, `interpolate`), single-band rasters/COG as colormap ramps, **XYZ / WMS tile layers with a thumbnail of the actual tile**, editable labels/colors/order, manual entries, multi-column, LaTeX labels. |
 | **Attribute tables** | Built from a layer's features: **summary by class** (area in ha or km², length in km, count, sum or average of a field, with count and percent columns and a total row) or a **feature list** with chosen columns; filter (`=`, `≠`, `>`, `<`, contains), sort, top N with "Other", decimals and number format (`1,234.56` or `1.234,56`). Area and length are measured on the ellipsoid. Values update when the data changes. |
 | **Charts** | Pie, donut (total in the centre), column and bar charts with the same data options; colors from the layer's GeoLibre symbology, a palette or one color; labels as percent, value or class; legend beside the chart; axis ticks that never overlap. |
-| **Color bar** | matplotlib-style: 39 colormaps + custom colors, reverse, continuous or classed, horizontal/vertical, **pointed or square extensions** (min/max/both), even/rounded/custom ticks with tick count, decimals, prefix/suffix, LaTeX title, reads min/max/colormap from GeoLibre raster (`rasterState.rescale`) or graduated layers.; **values from a raster**: min/max and colormap (incl. `_r` reversed) read from the layer's stretch or statistics, with round tick values. |
+| **Color bar** | 18 shapes, 39 colormaps plus custom colors, reversed, continuous or classed, horizontal or vertical, **pointed or square extensions**, even, rounded or custom ticks with number format, prefix and suffix, LaTeX title. Range and colors are read from the layer or raster, and labels can follow its classes. |
 | **Scale bars** | 11 styles incl. **dual units**: by default the SK 399 / topographic layout: round paper centimetres on top, kilometres below at the same ticks, every 0 aligned on the left, equal segments (first segment split on request): numeric 1:n. |
 | **North arrows** | 26 styles plus **your own PNG / SVG** (kept in a reusable library), follow map rotation, letter U/N with adjustable size. |
 | **Canva-style editing** | One click adds any item at the centre of the view (no box to draw); double-click or Enter edits text right on the page; text presets (heading, subheading, body, caption, map label, callout); text effects (shadow, lift, hollow, outline, highlight, neon, echo) and underline/strike/overline; flip horizontal/vertical for every item; image filters (brightness, contrast, saturation, grayscale, sepia, hue, blur + presets Mono, Vivid, Warm, Faded, Dramatic) and masks (circle, hexagon, star, heart, blob). |
 | **Text & LaTeX** | Text boxes with variables (`{title}`, `{date}`, `{scale}`…), `$…$` math anywhere (text, legend, color bar title, markers), formula item with 104-symbol catalog, structure templates and recent formulas (MathJax 3, vector output). Quick text bar: font (incl. installed fonts), size, bold, italic, color, alignment, superscript/subscript.; **fonts**: a searchable font picker with every **Google Font** (about 2,000 families, filter by sans, serif, display, script, mono, previewed in their own face) plus the fonts installed on your computer. Google Fonts are embedded in PNG, JPG, PDF and SVG exports.; **typography**: weight 100 to 900 (the weights each Google font really has), size, color and opacity, italic, small caps, underline, strikethrough, case, line height, letter spacing, paragraph gap, padding, left / centre / right / **justified** alignment, vertical alignment, and **auto size** (fixed box, auto height, or auto width). |
-| **Drawing** | Polyline, polygon, Bézier pen (click = corner, drag = curve), freehand (simplified + smoothed), arrow line; 33 shapes; fills: solid, gradient, hatch patterns (/ \ × − \| + ·); 6 dash styles. |
+| **Drawing** | Shapes, arc, star and polygon; pen (click = corner, drag = curve), pencil, polyline, closed path, arrow path and text on a path; union, subtract, intersect, exclude, flatten, outline and mask; point editing; solid, gradient, image and hatch fills; dash styles. |
 | **Symbols** | Point markers with labels (12 symbols); **icon catalog** with Maki (215) and Temaki (557) icons grouped by type (water, terrain, vegetation, transport, public services, health, education, religion, tourism, sports, utilities, hazards…) and **Google Material Symbols (3,912 icons in 17 categories: maps, travel, transit, home, business…)** in outlined, rounded or sharp style, regular or filled. The catalog searches as you type and loads icons in batches, and placed icons are stored in the layout so they work offline. |
 | **Effects** | Drop shadow and frosted glass (blurs the map behind; reproduced in exports) on any item. |
 | **Editing** | Minimal desktop-style workspace: every tool sits in the top bar (main menu and layout picker on the left; tools, map elements and insert menus in the centre; zoom, save and export on the right), outline icons that follow the light or dark theme, a full-height Layers panel, and an align, distribute and order bar at the top of the properties panel. Item properties grouped into Content, Style, Grid and Arrange tabs (or All); top-bar insert menus (Text, Draw, Shape, Image, Symbols, Scale bar), floating contextual toolbar for text and shapes, map navigation in the map panel (zoom in/out, fit layers, zoom to layer, previous/next extent), Move-content tool, collapsible left/right docks, item search, Figma-style selection (handles, rotation knob, size badge), hover outlines, multi-select, groups, align/distribute, lock/hide, rename, context menu, undo/redo, copy/paste, layers list. Round color wheel with brightness, hex, eyedropper, palette and recent colors. Light theme and soft neutral dark theme that follow GeoLibre.; **precise position and size** in mm, cm, in, pt or px, with a QGIS-style 9-point reference point, lock aspect ratio and ±90° rotation buttons. |
 | **Grid design** | Canvas grid with spacing, major lines every N, lines or dots, color and opacity; **layout grid** like Figma (columns and rows with gutters and margin, shown on screen only, items snap to the edges); ruler guides plus guides at an exact position, guide color; adjustable snap distance and arrow-key nudge steps. |
 | **Layouts & templates** | Several layouts per project, autosave, save/open `.layout.json`, **save your own templates** and start new layouts from them (maps re-framed on the current GeoLibre view). |
 | **QGIS templates** | **Export as `.qpt`**: labels, map frames (extent, rotation, CRS EPSG:3857, DMS/DD/UTM grid with zebra frame), pictures, shapes, scale bars and legends become native QGIS items linked to their map; items QGIS has no equivalent for (color bars, charts, tables, north arrows, LaTeX, icons, drawings) are embedded as SVG pictures, so the page looks the same. **Import `.qpt`** from QGIS 3: page size, labels, maps (extents in EPSG:3857, EPSG:4326, WGS 84 / UTM and DGN95 / UTM), pictures, shapes, scale bars, legends, polylines and polygons. Checked by loading and rendering exported files in QGIS 3.44. |
-| **Export** | PNG/JPG (75–600 dpi, page/white/transparent background), raster PDF, **vector PDF**, **GeoPDF** (every map frame georeferenced, WGS 84), SVG.; export settings open in their own window and a progress bar fills from left to right while maps render. |
+| **Export** | PNG and JPG (72 to 600 dpi or a size in pixels, quality, 256-color PNG, page, white or transparent background), PDF, **vector PDF**, **GeoPDF** (every map frame georeferenced, WGS 84) and SVG, in a full window with a live preview, an estimated file size and progress. |
 
 ## Screenshots
 
-All screenshots are taken in GeoLibre Desktop with Layout Composer 1.15.
+All screenshots are taken in GeoLibre Desktop with Layout Composer 1.17.
 
 | | |
 |---|---|
-| ![Data View in GeoLibre dark mode](docs/img/v115-data-view-dark.jpg) | ![Text ribbon and properties](docs/img/v115-text-toolbar.jpg) |
-| **Data View in GeoLibre dark mode** | **Text ribbon and properties** |
-| ![Map frame grid: DMS graticule, zebra frame, labels](docs/img/v115-grid.jpg) | ![Basemaps from the GeoLibre catalogue](docs/img/v115-basemaps.jpg) |
-| **Map frame grid: DMS graticule, zebra frame, labels** | **Basemaps from the GeoLibre catalogue** |
-| ![Legend panel: entries, patches, layout](docs/img/v115-legend.jpg) | ![Custom palettes and gradients](docs/img/v115-layer-custom.jpg) |
-| **Legend panel: entries, patches, layout** | **Custom palettes and gradients** |
-| ![Context menu](docs/img/v115-context-menu.jpg) | ![Color wheel](docs/img/v115-color-wheel.jpg) |
-| **Context menu** | **Color wheel** |
-| ![26 north arrows](docs/img/v115-north-arrows.jpg) | ![Shape library](docs/img/v115-shapes.jpg) |
-| **26 north arrows** | **Shape library** |
-| ![Draw tools](docs/img/v115-ribbon-draw.jpg) | ![Scale bar styles](docs/img/v115-scale-bars.jpg) |
-| **Draw tools** | **Scale bar styles** |
-| ![Point markers](docs/img/v115-symbols.jpg) | ![Maki / Temaki icon catalog](docs/img/v115-icon-catalog.jpg) |
-| **Point markers** | **Maki / Temaki icon catalog** |
-| ![Page size catalog](docs/img/v115-page.jpg) | ![Export: PNG, JPG, PDF, vector PDF, GeoPDF, SVG](docs/img/v115-export.jpg) |
-| **Page size catalog** | **Export: PNG, JPG, PDF, vector PDF, GeoPDF, SVG** |
-| ![Layouts and user templates](docs/img/v115-templates.jpg) | ![Item effects](docs/img/v115-effects.jpg) |
-| **Layouts and user templates** | **Item effects** |
+| ![Template library](docs/img/v117-templates.jpg) | ![Layer styling](docs/img/v117-layer-styling.jpg) |
+| **Template library** | **Layer styling: classes with their own fill and outline** |
+| ![Page panel](docs/img/v117-page.jpg) | ![Effects](docs/img/v117-effects.jpg) |
+| **Page and paper sizes** | **Effects for any item** |
+| ![Draw tab](docs/img/v117-ribbon-draw.jpg) | ![Export window](docs/img/v117-export.jpg) |
+| **Draw tab** | **Export: PNG, JPG, PDF, vector PDF, GeoPDF, SVG** |
 
 ## Install
 
-1. Download `layout-composer-1.11.0.zip` from [Releases](https://github.com/Defani/Layout-Composer/releases) (or build it with `python tools/build.py --release`).
-2. GeoLibre Desktop: copy the zip into `%APPDATA%\org.geolibre.desktop\plugins` (Windows) and restart GeoLibre: or install it from **Manage Plugins** in Settings once it is in the registry.
-3. Enable **Layout Composer** in the **Plugins** menu. A **Layout Composer** menu with the plugin's icon appears in GeoLibre's menu bar: *Open Layout Composer* to design a print map, *Back to the Map* to return, plus Map Tools, the Map Tools ribbon and the tour.
+1. Download `layout-composer-1.17.0.zip` from [Releases](https://github.com/Defani/Layout-Composer/releases).
+2. In GeoLibre Desktop open **Plugins › Installed › Manage plugins… › Settings** and pick the file with **Choose .zip…**. No restart is needed. Once it is in the registry, it can also be installed and updated from the same window.
+3. Open it from the **Plugins** menu, or with the **Layout View** icon at the bottom left of the GeoLibre map.
 
 ## Quick start
 
-1. Set the page in the status bar (Portrait / Landscape) or in the *Page* tab of the property panel (size catalog).
-2. On the **Insert** tab click **Map**, then drag a box on the page (or click once for the default size). The **Map Frame** and **Grid** tabs appear: set the scale, basemap, frame and the coordinate grid there. Use the **Hand** to move what is inside the frame.
-3. Add **Legend, Color bar, North, Scale bar, Text, LaTeX, Table, Symbol, HTML, Mermaid, Data (tables and charts), Draw, Shape, Image, Symbols** from the **Insert** tab. The **Format** tab shows the settings of whatever is selected; **All properties** (Arrange group) opens the full side panel.
-4. Click the **Export** icon at the top right. A window opens with the format (PNG, JPG, PDF, Vector PDF, GeoPDF, SVG), resolution, background and file name; a bar shows the progress from left to right. To continue in QGIS, use **Export as QGIS template (.qpt)** in the main menu.
+1. Pick a sheet in **Templates**, or set the paper in **Page**.
+2. On the **Insert** tab click **Map**, then drag a box on the page. Set its layers, basemap, extent, projection and grid in the **Item** panel, and its scale in the status bar. Double-click the map to move its content.
+3. Add **Legend, Color bar, North, Scale bar, Text, Table, Data, Image** and more from **Insert**, and shapes and paths from **Draw**. The **Item** panel shows the settings of whatever is selected.
+4. Click **Export** at the top right and choose the format, resolution, background and file name. To continue in QGIS, use **Export as QGIS template (.qpt)** in the main menu.
 
 ## Architecture
 
@@ -399,16 +298,16 @@ src/            sources (JavaScript and style.css), bundled and minified into pl
   07d-dataprops.js  panels for tables, charts and layers per map frame
   08-export.js      PNG/JPG/PDF/vector PDF/GeoPDF/SVG
   08b-qpt.js        QGIS .qpt template import and export
-  08c-mapseries.js  Map Series (atlas): pages per feature, variables, multi-page export
   09-plugin.js      GeoLibre plugin entry
   10b-palette.js    Category Colors: Distinct 200 / SK 399 / ColorBrewer palettes applied to a layer
-  10-maptools.js    Map Tools ribbon and menu: MGRS/UTM/DMS coordinates, features from coordinates and tables, map chips
 plugin/         plugin.json, LICENSE, NOTICE.md; index.js and style.css are built
 vendor/         jsPDF, svg2pdf.js, MathJax, Mermaid and Plotly.js as released, embedded in the bundle
 tools/          build.py (bundle, minify, zip), build_catalog.py (groups Maki/Temaki icons by type), build_material.py (Material Symbols by category), screenshots.py (README images)
 test/           HTML test harnesses (MapLibre + mock GeoLibre API)
 examples/       sample layouts
 ```
+
+Versions after 1.11 are built by patching the released bundle, not from `src/`. The patches for 1.17 are in [`tools/v1.17/`](tools/v1.17/).
 
 ```bash
 sh build.sh
